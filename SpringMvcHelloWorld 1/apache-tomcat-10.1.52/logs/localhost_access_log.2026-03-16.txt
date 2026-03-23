@@ -1,0 +1,7 @@
+0:0:0:0:0:0:0:1 - - [16/Mar/2026:07:23:35 +0545] "GET /SpringMvcHelloWorld/hello HTTP/1.1" 200 534
+0:0:0:0:0:0:0:1 - - [16/Mar/2026:07:23:35 +0545] "GET /SpringMvcHelloWorld/css/style.css HTTP/1.1" 200 1944
+0:0:0:0:0:0:0:1 - - [16/Mar/2026:07:23:35 +0545] "GET /favicon.ico HTTP/1.1" 200 21630
+0:0:0:0:0:0:0:1 - - [16/Mar/2026:07:24:11 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 978
+0:0:0:0:0:0:0:1 - - [16/Mar/2026:07:34:41 +0545] "POST /SpringMvcHelloWorld/register HTTP/1.1" 200 915
+0:0:0:0:0:0:0:1 - - [16/Mar/2026:07:35:59 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 978
+0:0:0:0:0:0:0:1 - - [16/Mar/2026:07:36:05 +0545] "POST /SpringMvcHelloWorld/register HTTP/1.1" 200 915
