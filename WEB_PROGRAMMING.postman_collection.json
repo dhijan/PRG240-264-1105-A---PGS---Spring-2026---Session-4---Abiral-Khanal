@@ -1,21 +1,19 @@
 {
   "info": {
     "name": "WEB PROGRAMIING",
+    "_postman_id": "web-programming-collection",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
+  "variable": [
+    { "key": "base", "value": "http://localhost:8080/SpringMvcHelloWorld" }
+  ],
   "item": [
     {
       "name": "API List",
       "request": {
         "method": "GET",
         "header": [],
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api"]
-        }
+        "url": { "raw": "{{base}}/api", "host": ["{{base}}"], "path": ["api"] }
       }
     },
     {
@@ -25,16 +23,9 @@
         "header": [{ "key": "Content-Type", "value": "application/json" }],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"username\": \"user\",\n    \"password\": \"user123\"\n}",
-          "options": { "raw": { "language": "json" } }
+          "raw": "{\n  \"username\": \"user\",\n  \"password\": \"user123\"\n}"
         },
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/auth/login",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "auth", "login"]
-        }
+        "url": { "raw": "{{base}}/api/auth/login", "host": ["{{base}}"], "path": ["api","auth","login"] }
       }
     },
     {
@@ -44,16 +35,9 @@
         "header": [{ "key": "Content-Type", "value": "application/json" }],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"username\": \"john\",\n    \"password\": \"john123\",\n    \"name\": \"John Doe\",\n    \"email\": \"john@example.com\"\n}",
-          "options": { "raw": { "language": "json" } }
+          "raw": "{\n  \"username\": \"newuser\",\n  \"password\": \"pass123\",\n  \"name\": \"New User\",\n  \"email\": \"newuser@example.com\"\n}"
         },
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/auth/signup",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "auth", "signup"]
-        }
+        "url": { "raw": "{{base}}/api/auth/signup", "host": ["{{base}}"], "path": ["api","auth","signup"] }
       }
     },
     {
@@ -61,13 +45,7 @@
       "request": {
         "method": "GET",
         "header": [],
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/auth/logout",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "auth", "logout"]
-        }
+        "url": { "raw": "{{base}}/api/auth/logout", "host": ["{{base}}"], "path": ["api","auth","logout"] }
       }
     },
     {
@@ -77,16 +55,9 @@
         "header": [{ "key": "Content-Type", "value": "application/json" }],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"username\": \"admin\",\n    \"password\": \"admin123\"\n}",
-          "options": { "raw": { "language": "json" } }
+          "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"admin123\"\n}"
         },
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/auth/employee/login",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "auth", "employee", "login"]
-        }
+        "url": { "raw": "{{base}}/api/auth/employee/login", "host": ["{{base}}"], "path": ["api","auth","employee","login"] }
       }
     },
     {
@@ -96,16 +67,9 @@
         "header": [{ "key": "Content-Type", "value": "application/json" }],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"username\": \"emp1\",\n    \"password\": \"emp123\",\n    \"name\": \"Jane Smith\",\n    \"email\": \"jane@noirscent.com\",\n    \"contactNumber\": \"9801234567\",\n    \"position\": \"Sales\"\n}",
-          "options": { "raw": { "language": "json" } }
+          "raw": "{\n  \"username\": \"emp1\",\n  \"password\": \"emp123\",\n  \"name\": \"John Doe\",\n  \"email\": \"john@example.com\",\n  \"contactNumber\": \"9800000001\",\n  \"position\": \"Sales\"\n}"
         },
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/auth/employee/signup",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "auth", "employee", "signup"]
-        }
+        "url": { "raw": "{{base}}/api/auth/employee/signup", "host": ["{{base}}"], "path": ["api","auth","employee","signup"] }
       }
     },
     {
@@ -113,13 +77,7 @@
       "request": {
         "method": "GET",
         "header": [],
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/products",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "products"]
-        }
+        "url": { "raw": "{{base}}/api/products", "host": ["{{base}}"], "path": ["api","products"] }
       }
     },
     {
@@ -127,13 +85,7 @@
       "request": {
         "method": "GET",
         "header": [],
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/products/1",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "products", "1"]
-        }
+        "url": { "raw": "{{base}}/api/products/1", "host": ["{{base}}"], "path": ["api","products","1"] }
       }
     },
     {
@@ -141,13 +93,7 @@
       "request": {
         "method": "GET",
         "header": [],
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/employees",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "employees"]
-        }
+        "url": { "raw": "{{base}}/api/employees", "host": ["{{base}}"], "path": ["api","employees"] }
       }
     },
     {
@@ -157,16 +103,9 @@
         "header": [{ "key": "Content-Type", "value": "application/json" }],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"name\": \"Ram Sharma\",\n    \"email\": \"ram@noirscent.com\",\n    \"contactNumber\": \"9812345678\",\n    \"position\": \"Cashier\"\n}",
-          "options": { "raw": { "language": "json" } }
+          "raw": "{\n  \"name\": \"Jane Smith\",\n  \"email\": \"jane@example.com\",\n  \"contactNumber\": \"9800000002\",\n  \"position\": \"Cashier\"\n}"
         },
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/employees",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "employees"]
-        }
+        "url": { "raw": "{{base}}/api/employees", "host": ["{{base}}"], "path": ["api","employees"] }
       }
     },
     {
@@ -176,16 +115,9 @@
         "header": [{ "key": "Content-Type", "value": "application/json" }],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"name\": \"Updated Admin\",\n    \"email\": \"newadmin@noirscent.com\",\n    \"contactNumber\": \"9811111111\",\n    \"position\": \"Senior Manager\"\n}",
-          "options": { "raw": { "language": "json" } }
+          "raw": "{\n  \"name\": \"Jane Updated\",\n  \"email\": \"jane.updated@example.com\",\n  \"contactNumber\": \"9800000099\",\n  \"position\": \"Manager\"\n}"
         },
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/employees/admin",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "employees", "admin"]
-        }
+        "url": { "raw": "{{base}}/api/employees/admin", "host": ["{{base}}"], "path": ["api","employees","admin"] }
       }
     },
     {
@@ -193,13 +125,7 @@
       "request": {
         "method": "DELETE",
         "header": [],
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/employees/emp1",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "employees", "emp1"]
-        }
+        "url": { "raw": "{{base}}/api/employees/emp1", "host": ["{{base}}"], "path": ["api","employees","emp1"] }
       }
     },
     {
@@ -207,13 +133,7 @@
       "request": {
         "method": "GET",
         "header": [],
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/users",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "users"]
-        }
+        "url": { "raw": "{{base}}/api/users", "host": ["{{base}}"], "path": ["api","users"] }
       }
     },
     {
@@ -221,13 +141,7 @@
       "request": {
         "method": "GET",
         "header": [],
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/users/user",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "users", "user"]
-        }
+        "url": { "raw": "{{base}}/api/users/user", "host": ["{{base}}"], "path": ["api","users","user"] }
       }
     },
     {
@@ -237,16 +151,9 @@
         "header": [{ "key": "Content-Type", "value": "application/json" }],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"name\": \"Updated User\",\n    \"email\": \"newuser@example.com\"\n}",
-          "options": { "raw": { "language": "json" } }
+          "raw": "{\n  \"name\": \"Demo User Updated\",\n  \"email\": \"user.updated@example.com\"\n}"
         },
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/users/user",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "users", "user"]
-        }
+        "url": { "raw": "{{base}}/api/users/user", "host": ["{{base}}"], "path": ["api","users","user"] }
       }
     },
     {
@@ -254,13 +161,7 @@
       "request": {
         "method": "DELETE",
         "header": [],
-        "url": {
-          "raw": "http://localhost:8080/SpringMvcHelloWorld/api/users/john",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["SpringMvcHelloWorld", "api", "users", "john"]
-        }
+        "url": { "raw": "{{base}}/api/users/newuser", "host": ["{{base}}"], "path": ["api","users","newuser"] }
       }
     }
   ]

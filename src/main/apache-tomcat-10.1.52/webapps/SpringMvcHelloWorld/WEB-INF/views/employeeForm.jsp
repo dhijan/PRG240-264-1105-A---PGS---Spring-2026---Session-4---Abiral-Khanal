@@ -1,5 +1,5 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
-
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,6 +11,14 @@
 <body>
     <div class="card">
         <h1>Employee Registration</h1>
+        <c:if test="${not empty loggedInUser}">
+            <div style="background:#f0f4ff;border:1px solid #c0ccee;border-radius:6px;padding:12px 16px;margin-bottom:18px;font-size:0.95em;">
+                <strong>Logged in as:</strong>
+                ${loggedInUser.name} &nbsp;|&nbsp;
+                <em>${loggedInUser.username}</em> &nbsp;|&nbsp;
+                ${loggedInUser.email}
+            </div>
+        </c:if>
         <form action="${pageContext.request.contextPath}/register" method="post">
             <label for="name">Name</label>
             <input type="text" id="name" name="name" required>

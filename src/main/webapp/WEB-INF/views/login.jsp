@@ -15,7 +15,7 @@
         <c:if test="${not empty error}">
             <p style="color: #ff7b7b; margin-bottom: 12px;">${error}</p>
         </c:if>
-
+        <p style="color:#aaa;font-size:0.85em;margin-bottom:14px;">Default account: <strong style="color:#ccc;">user</strong> / <strong style="color:#ccc;">user123</strong></p>
         <form action="${pageContext.request.contextPath}/login" method="post">
             <label for="username">Username</label>
             <input type="text" id="username" name="username" value="${enteredUsername}" required>
