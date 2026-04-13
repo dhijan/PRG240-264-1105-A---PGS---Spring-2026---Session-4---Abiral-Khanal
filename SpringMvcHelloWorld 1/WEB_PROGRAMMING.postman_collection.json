@@ -1,0 +1,168 @@
+{
+  "info": {
+    "name": "WEB PROGRAMIING",
+    "_postman_id": "web-programming-collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "base", "value": "http://localhost:8080/SpringMvcHelloWorld" }
+  ],
+  "item": [
+    {
+      "name": "API List",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{base}}/api", "host": ["{{base}}"], "path": ["api"] }
+      }
+    },
+    {
+      "name": "User Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"user\",\n  \"password\": \"user123\"\n}"
+        },
+        "url": { "raw": "{{base}}/api/auth/login", "host": ["{{base}}"], "path": ["api","auth","login"] }
+      }
+    },
+    {
+      "name": "User Signup",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"newuser\",\n  \"password\": \"pass123\",\n  \"name\": \"New User\",\n  \"email\": \"newuser@example.com\"\n}"
+        },
+        "url": { "raw": "{{base}}/api/auth/signup", "host": ["{{base}}"], "path": ["api","auth","signup"] }
+      }
+    },
+    {
+      "name": "Logout",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{base}}/api/auth/logout", "host": ["{{base}}"], "path": ["api","auth","logout"] }
+      }
+    },
+    {
+      "name": "Employee Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"admin123\"\n}"
+        },
+        "url": { "raw": "{{base}}/api/auth/employee/login", "host": ["{{base}}"], "path": ["api","auth","employee","login"] }
+      }
+    },
+    {
+      "name": "Employee Signup",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"emp1\",\n  \"password\": \"emp123\",\n  \"name\": \"John Doe\",\n  \"email\": \"john@example.com\",\n  \"contactNumber\": \"9800000001\",\n  \"position\": \"Sales\"\n}"
+        },
+        "url": { "raw": "{{base}}/api/auth/employee/signup", "host": ["{{base}}"], "path": ["api","auth","employee","signup"] }
+      }
+    },
+    {
+      "name": "Get All Products",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{base}}/api/products", "host": ["{{base}}"], "path": ["api","products"] }
+      }
+    },
+    {
+      "name": "Get Single Product",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{base}}/api/products/1", "host": ["{{base}}"], "path": ["api","products","1"] }
+      }
+    },
+    {
+      "name": "Get All Employees",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{base}}/api/employees", "host": ["{{base}}"], "path": ["api","employees"] }
+      }
+    },
+    {
+      "name": "Add New Employee",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Jane Smith\",\n  \"email\": \"jane@example.com\",\n  \"contactNumber\": \"9800000002\",\n  \"position\": \"Cashier\"\n}"
+        },
+        "url": { "raw": "{{base}}/api/employees", "host": ["{{base}}"], "path": ["api","employees"] }
+      }
+    },
+    {
+      "name": "Update Employee",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Jane Updated\",\n  \"email\": \"jane.updated@example.com\",\n  \"contactNumber\": \"9800000099\",\n  \"position\": \"Manager\"\n}"
+        },
+        "url": { "raw": "{{base}}/api/employees/admin", "host": ["{{base}}"], "path": ["api","employees","admin"] }
+      }
+    },
+    {
+      "name": "Delete Employee",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": { "raw": "{{base}}/api/employees/emp1", "host": ["{{base}}"], "path": ["api","employees","emp1"] }
+      }
+    },
+    {
+      "name": "Get All Users",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{base}}/api/users", "host": ["{{base}}"], "path": ["api","users"] }
+      }
+    },
+    {
+      "name": "Get Single User",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{base}}/api/users/user", "host": ["{{base}}"], "path": ["api","users","user"] }
+      }
+    },
+    {
+      "name": "Update User",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Demo User Updated\",\n  \"email\": \"user.updated@example.com\"\n}"
+        },
+        "url": { "raw": "{{base}}/api/users/user", "host": ["{{base}}"], "path": ["api","users","user"] }
+      }
+    },
+    {
+      "name": "Delete User",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": { "raw": "{{base}}/api/users/newuser", "host": ["{{base}}"], "path": ["api","users","newuser"] }
+      }
+    }
+  ]
+}

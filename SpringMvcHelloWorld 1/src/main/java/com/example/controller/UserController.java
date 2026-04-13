@@ -2,6 +2,7 @@ package com.example.controller;
 
 import com.example.model.User;
 import com.example.service.UserService;
+import jakarta.servlet.http.HttpSession;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -38,15 +39,15 @@ public class UserController {
             return "userForm";
         }
 
-        model.addAttribute("user", user);
-        return "userSummary";
+        return "redirect:/login";
     }
 
     @PostMapping("/login")
     public String loginUser(
             @RequestParam("username") String username,
             @RequestParam("password") String password,
-            Model model) {
+            Model model,
+            HttpSession session) {
 
         User user = userService.authenticateUser(username, password);
         if (user == null) {
@@ -55,7 +56,7 @@ public class UserController {
             return "login";
         }
 
-        model.addAttribute("user", user);
-        return "loginSuccess";
+        session.setAttribute("loggedInUser", user);
+        return "redirect:/register";
     }
 }

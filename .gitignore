@@ -1,0 +1,33 @@
+# Compiled class files
+*.class
+
+# WAR files
+*.war
+*.jar
+
+# Maven target directories
+target/
+*/target/
+*/*/target/
+
+# Tomcat logs
+**/logs/*.log
+**/logs/*.txt
+
+# Tomcat work directory (compiled JSPs)
+**/work/
+
+# Tomcat webapps (deployed artifacts)
+**/webapps/SpringMvcHelloWorld/
+**/webapps/SpringMvcHelloWorld.war
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db

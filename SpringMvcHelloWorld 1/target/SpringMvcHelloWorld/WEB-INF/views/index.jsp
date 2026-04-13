@@ -20,7 +20,6 @@
       <div class="nav-right">
         <a class="btn btnPrimary" href="${pageContext.request.contextPath}/register">Employee Register</a>
         <a class="btn btnPrimary" href="${pageContext.request.contextPath}/signup">User Sign Up</a>
-        <a class="btn btnPrimary" href="${pageContext.request.contextPath}/login">User Login</a>
       </div>
     </div>
   </header>

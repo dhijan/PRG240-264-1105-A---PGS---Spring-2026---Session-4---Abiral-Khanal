@@ -1,5 +1,5 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
-
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,6 +11,14 @@
 <body>
     <div class="card">
         <h1>Registration Summary</h1>
+        <c:if test="${not empty loggedInUser}">
+            <div style="background:#f0f4ff;border:1px solid #c0ccee;border-radius:6px;padding:12px 16px;margin-bottom:18px;font-size:0.95em;">
+                <strong>Registered by:</strong>
+                ${loggedInUser.name} &nbsp;|&nbsp;
+                <em>${loggedInUser.username}</em> &nbsp;|&nbsp;
+                ${loggedInUser.email}
+            </div>
+        </c:if>
         <table>
             <tr>
                 <th>Name</th>
@@ -38,6 +46,7 @@
             </tr>
         </table>
         <a class="back-link" href="${pageContext.request.contextPath}/register">Register Another Employee</a>
+        <a class="back-link" href="${pageContext.request.contextPath}/login" style="margin-left:12px;">Back to Login</a>
     </div>
 </body>
 </html>

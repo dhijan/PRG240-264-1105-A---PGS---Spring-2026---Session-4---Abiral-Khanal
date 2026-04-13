@@ -26,4 +26,14 @@
         <property name="suffix" value=".jsp"/>
     </bean>
 
+    <!-- JWT interceptor: protect all /api/** routes except /api/auth/** -->
+    <mvc:interceptors>
+        <mvc:interceptor>
+            <mvc:mapping path="/api/**"/>
+            <mvc:exclude-mapping path="/api/auth/**"/>
+            <mvc:exclude-mapping path="/api"/>
+            <bean class="com.example.security.JwtAuthInterceptor"/>
+        </mvc:interceptor>
+    </mvc:interceptors>
+
 </beans>

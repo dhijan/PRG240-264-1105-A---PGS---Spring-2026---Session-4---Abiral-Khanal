@@ -7,4 +7,4 @@ if %ERRORLEVEL% neq 0 (
     exit /b 1
 )
 
-copy /Y "target\SpringMvcHelloWorld.war" "C:\Users\GF63\Downloads\SpringMvcHelloWorld 1 2\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war"
+copy /Y "target\SpringMvcHelloWorld.war" "src\main\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war"
