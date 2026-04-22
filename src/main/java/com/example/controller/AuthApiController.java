@@ -5,6 +5,7 @@ import com.example.dto.LoginRequestDTO;
 import com.example.dto.UserSignupRequestDTO;
 import com.example.model.Employee;
 import com.example.model.User;
+import com.example.security.JwtUtil;
 import com.example.service.EmployeeService;
 import com.example.service.UserService;
 import jakarta.servlet.http.HttpSession;
@@ -21,6 +22,7 @@ public class AuthApiController {
 
     @Autowired private UserService userService;
     @Autowired private EmployeeService employeeService;
+    @Autowired private JwtUtil jwtUtil;
 
     @PostMapping("/login")
     public ResponseEntity<?> userLogin(@RequestBody LoginRequestDTO dto, HttpSession session) {
@@ -29,9 +31,11 @@ public class AuthApiController {
         User user = userService.authenticateUser(dto.getUsername(), dto.getPassword());
         if (user == null) return error(401, "Invalid username or password");
         session.setAttribute("loggedInUser", user);
+        String token = jwtUtil.generateToken(user.getUsername());
         Map<String, Object> res = new HashMap<>();
         res.put("status", "success"); res.put("message", "Login successful");
         res.put("username", user.getUsername()); res.put("name", user.getName()); res.put("email", user.getEmail());
+        res.put("token", token);
         return ResponseEntity.ok(res);
     }
 
@@ -55,9 +59,11 @@ public class AuthApiController {
         Employee emp = employeeService.authenticate(dto.getUsername(), dto.getPassword());
         if (emp == null) return error(401, "Invalid username or password");
         session.setAttribute("loggedInEmployee", emp);
+        String token = jwtUtil.generateToken(emp.getUsername());
         Map<String, Object> res = new HashMap<>();
         res.put("status", "success"); res.put("message", "Employee login successful");
         res.put("username", emp.getUsername()); res.put("name", emp.getName()); res.put("position", emp.getPosition());
+        res.put("token", token);
         return ResponseEntity.ok(res);
     }
 

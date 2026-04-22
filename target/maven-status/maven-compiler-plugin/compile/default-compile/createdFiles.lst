@@ -29,6 +29,7 @@ com\example\controller\AuthApiController.class
 com\example\dao\UserDAOImpl.class
 com\example\dto\EmployeeDTO.class
 com\example\model\Product.class
+com\example\security\JwtUtil.class
 com\example\service\UserService.class
 com\example\controller\ApiInfoController.class
 com\example\dto\UserSignupRequestDTO.class
