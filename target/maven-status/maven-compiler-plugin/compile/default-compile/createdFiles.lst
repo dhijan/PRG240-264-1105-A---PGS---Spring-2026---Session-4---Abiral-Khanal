@@ -10,8 +10,10 @@ com\example\dto\EmployeeResponseDTO.class
 com\example\controller\EmployeeApiController.class
 com\example\controller\HelloController.class
 com\example\dto\UserResponseDTO.class
+com\example\security\JwtAuthInterceptor.class
 com\example\dto\CartItemResponseDTO.class
 com\example\dto\ProductResponseDTO.class
+com\example\controller\EmployeeWebController.class
 com\example\dao\UserDAO.class
 com\example\model\User.class
 com\example\controller\UserApiController.class
@@ -26,6 +28,7 @@ com\example\dto\UpdateUserRequestDTO.class
 com\example\model\Employee.class
 com\example\model\CartItem.class
 com\example\controller\AuthApiController.class
+com\example\controller\EmployeeDashboardController.class
 com\example\dao\UserDAOImpl.class
 com\example\dto\EmployeeDTO.class
 com\example\model\Product.class

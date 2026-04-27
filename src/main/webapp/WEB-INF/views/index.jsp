@@ -18,7 +18,7 @@
         <button type="button">Search</button>
       </div>
       <div class="nav-right">
-        <a class="btn btnPrimary" href="${pageContext.request.contextPath}/register">Employee Register</a>
+        <a class="btn btnPrimary" href="${pageContext.request.contextPath}/employee/login">Employee Login</a>
         <a class="btn btnPrimary" href="${pageContext.request.contextPath}/signup">User Sign Up</a>
       </div>
     </div>

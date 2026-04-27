@@ -20,4 +20,12 @@ public class ProductService {
     public Product getById(int id) {
         return productDao.findById(id);
     }
+
+    public Product saveProduct(Product product) {
+        return productDao.save(product);
+    }
+
+    public boolean deleteProduct(int id) {
+        return productDao.delete(id);
+    }
 }

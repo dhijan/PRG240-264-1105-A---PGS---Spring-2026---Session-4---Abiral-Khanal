@@ -57,6 +57,12 @@ public class UserController {
         }
 
         session.setAttribute("loggedInUser", user);
-        return "redirect:/register";
+        return "redirect:/dashboard";
+    }
+
+    @GetMapping("/logout")
+    public String logout(HttpSession session) {
+        session.invalidate();
+        return "redirect:/login";
     }
 }

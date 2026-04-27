@@ -17,8 +17,12 @@
     <!-- Enable Spring MVC annotations like @Controller, @RequestMapping, @GetMapping -->
     <mvc:annotation-driven/>
 
-    <!-- Serve static resources (CSS, JS, images) from /resources/ URL path -->
+    <!-- File upload support -->
+    <bean id="multipartResolver" class="org.springframework.web.multipart.support.StandardServletMultipartResolver"/>
+
+    <!-- Serve static resources from CSS and uploads folders -->
     <mvc:resources mapping="/css/**" location="/css/"/>
+    <mvc:resources mapping="/uploads/**" location="/uploads/"/>
 
     <!-- ViewResolver: maps view names returned by Controllers to JSP files -->
     <bean class="org.springframework.web.servlet.view.InternalResourceViewResolver">
